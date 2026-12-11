@@ -1,16 +1,56 @@
-# React + Vite
+# Passcode Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A clean, responsive Passcode Generator web application built with React, Vite, and Tailwind CSS using pure JavaScript and JSX.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Instant Passcode Generation** — Automatically updates when length or character options change, plus a one-click regenerate (`↻`) button.
+- **Customizable Length** — Adjust passcode length from `6` to `100` characters via a range slider.
+- **Character Options** — Toggle inclusion of numbers (`0-9`) and special characters (`!@#$%^&*()_+`).
+- **One-Click Copy** — Copies the generated passcode to the clipboard with visual `Copied!` feedback.
 
-## React Compiler
+## Tech Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React (`^19.3.1`)** & **React DOM (`^19.3.1`)** — UI components and state/ref hooks (`useState`, `useCallback`, `useRef`) in pure JavaScript & JSX.
+- **Vite (`^8.4.0`)** & **`@vitejs/plugin-react` (`^6.3.0`)** — Fast development server with HMR and production bundling.
+- **Tailwind CSS (`^4.3.5`)** & **`@tailwindcss/vite` (`^4.3.5`)** — Utility-first CSS styling with Tailwind v4 Vite plugin integration.
+- **Oxlint (`^1.94.0`)** — Fast linting for JavaScript and React code.
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+├── index.html          # HTML entry point
+├── package.json        # Dependencies and scripts
+├── vite.config.js      # Vite + React + Tailwind CSS plugin configuration
+└── src/
+    ├── App.jsx         # Passcode Generator component
+    ├── index.css       # Tailwind CSS import
+    └── main.jsx        # React root render
+```
+
+## Getting Started
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+4. **Preview the production build:**
+   ```bash
+   npm run preview
+   ```
+
+5. **Run the linter:**
+   ```bash
+   npm run lint
+   ```
